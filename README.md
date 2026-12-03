@@ -108,7 +108,7 @@ npm run verify   # everything above, plus module-graph and boundary checks
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — modules, data flow, determinism and build/deploy.
 - [`docs/CONTENT.md`](docs/CONTENT.md) — how to add an enemy, item or depth band.
 - [`docs/RELEASING.md`](docs/RELEASING.md) — version, checks, tag, release and itch handoff.
-- [`../STANDARD.md`](../STANDARD.md) — the shared contract across the three games.
+- `../STANDARD.md` — the shared contract across the three games.
 
 ## Project layout
 
