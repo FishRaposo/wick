@@ -133,3 +133,6 @@ tasks/            the task pack and its verifier
 ## License
 
 [MIT](LICENSE)
+---
+
+Built by [Vinícius Raposo](https://fishraposo.github.io) — more work, and contact for fixed-price engagements.
