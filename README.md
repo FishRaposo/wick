@@ -1,5 +1,18 @@
 # Wick
 
+**A turn-based roguelike where your lantern's oil is your field of view.**
+
+Light is the resource, the map and the clock. Every step burns oil, and what you can see is exactly what you can still afford.
+
+[**Live demo**](https://fishraposo.github.io/wick/)
+
+## What you get
+
+- Turn-based tactics on an HTML5 canvas
+- Oil as light radius and timer at once
+- Procedural rooms with a deterministic seed
+
+---
 A turn-based roguelike where your lantern's oil is your field of view.
 
 ![Wick gameplay: the lantern lights a small circle of a procedurally generated floor as the player walks toward the stairs](media/demo.gif)
